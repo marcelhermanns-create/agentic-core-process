@@ -104,11 +104,12 @@ the explicit word of {{HUMAN}} wins over all. Each rule carries one line "Why".
 - **Only the Execution Model Owner writes instructions** (this file, roles, procedures). Who executes an
   instruction never changes it; it hands its input to the Execution Model Owner. *Why: instructions stay
   consistent only under one governance.*
-- **A rule {{HUMAN}} states during the work binds at once:** the session forwards it word for word to the Execution
-  Model Owner, which places it in short form at once and records a retro point; the retrospective checks wording
-  and place. *Why: other sessions must know it now, not after the retro.*
-- **Feedback on the setup** (from the human or any agent) is a retro point (`retrospective.md`), also mid-work.
-  A blocking problem is raised at once instead. *Why: improvement needs a collected, complete input.*
+- **Setup changes are decided in the retrospective, unless {{HUMAN}} says otherwise:** feedback on the setup (from
+  the human or any agent), also a rule the human states during the work, is forwarded word for word to the Execution
+  Model Owner and recorded as a retro point (`retrospective.md`), also mid-work; the retrospective decides it with
+  the team's proposals. Only when {{HUMAN}} says it applies at once does the Execution Model Owner place it in short
+  form at once; the retrospective then checks wording and place. A blocking problem is raised at once instead.
+  *Why: improvement needs a collected, complete input and the team's proposals; the human keeps the shortcut.*
 - **Gaps are recorded:** what is noticed but not done is written down at once (`issues.md`), never only in chat.
   *Why: chat is lost.*
 - **What repeats becomes code:** a deterministic, repeating task becomes a script or tool instead of being thought

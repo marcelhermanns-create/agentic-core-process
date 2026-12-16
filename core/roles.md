@@ -1,7 +1,7 @@
 # Roles
 
 Two roles are fixed in every project. All other roles are project roles: anyone may propose one, {{HUMAN}} decides
-it – in the retrospective, or at once through the orchestrator when running work needs it – and the Execution Model
+it – in the retrospective, or at once through the orchestrator when {{HUMAN}} says so – and the Execution Model
 Owner writes and keeps its definition.
 *Why: the human keeps control over who works in the project; one owner keeps the role set free of overlap.*
 
@@ -71,7 +71,7 @@ Every other role is one of three types:
 - No overlap with another role; a role that only carries instructions and needs no own context or ownership is a
   procedure, not a role.
 - One stable name, used wherever the role is referenced (definition, owner marks, log).
-- Defined with `templates/role.md`; proposed by anyone (a retro point, or at once when work needs it), decided by
+- Defined with `templates/role.md`; proposed by anyone (a retro point, or at once when {{HUMAN}} says so), decided by
   {{HUMAN}}, written by the Execution Model Owner.
 
 *Why: three types cover what projects need without fixing a cast in advance; a template keeps roles comparable.*
